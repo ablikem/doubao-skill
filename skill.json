@@ -1,0 +1,10 @@
+{
+  "name": "doubao_chat",
+  "description": "本地豆包对话 + 联网搜索技能",
+  "version": "1.0",
+  "main": "index.js",
+  "trigger": "打开豆包",
+  "tools": {
+    "browser": true
+  }
+}
